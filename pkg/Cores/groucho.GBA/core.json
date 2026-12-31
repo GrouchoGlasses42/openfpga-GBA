@@ -6,11 +6,11 @@
         "gba"
       ],
       "shortname": "GBA",
-      "description": "Game Boy Advance with RTC. Active development, check the README for more feature info.",
-      "author": "mincer_ray",
-      "url": "https://github.com/mincer-ray/openfpga-GBA",
-      "version": "2.0.0",
-      "date_release": "2026-12-19"
+      "description": "GBA by mincer_ray, with EverDrive GBA PRO motion sensors",
+      "author": "groucho",
+      "url": "https://github.com/GrouchoGlasses42/openfpga-GBA",
+      "version": "2.0.0-sensor.1",
+      "date_release": "2026-12-31"
     },
     "framework": {
       "target_product": "Analogue Pocket",

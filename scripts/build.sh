@@ -9,13 +9,13 @@ SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 PROJECT_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
 
 RBF="$PROJECT_DIR/src/fpga/build/output_files/ap_core.rbf"
-RBF_R="$PROJECT_DIR/pkg/Cores/mincer_ray.GBA/bitstream.rbf_r"
+RBF_R="$PROJECT_DIR/pkg/Cores/groucho.GBA/bitstream.rbf_r"
 
 SENSOR_SEED=6
 WHAT="${1:-all}"
 
 mkdir -p "$PROJECT_DIR/build_output"
-cp "$PROJECT_DIR/loader/loader.bin" "$PROJECT_DIR/pkg/Cores/mincer_ray.GBA/loader.bin"
+cp "$PROJECT_DIR/loader/loader.bin" "$PROJECT_DIR/pkg/Cores/groucho.GBA/loader.bin"
 
 if [[ "$WHAT" != sensor ]]; then
 echo "=== Starting Quartus build via Docker ==="
@@ -42,7 +42,7 @@ if [[ "$WHAT" != full ]]; then
 # The same sources in a scratch copy, with the sensor switch and its own seed.
 WORK="$PROJECT_DIR/build_output/sensor"
 QSF="$WORK/src/fpga/build/ap_core.qsf"
-SENSOR_R="$PROJECT_DIR/pkg/Cores/mincer_ray.GBA/sensor.rbf_r"
+SENSOR_R="$PROJECT_DIR/pkg/Cores/groucho.GBA/sensor.rbf_r"
 rm -rf "$WORK"
 mkdir -p "$WORK"
 (cd "$PROJECT_DIR" && tar --exclude=db --exclude=incremental_db --exclude=output_files \

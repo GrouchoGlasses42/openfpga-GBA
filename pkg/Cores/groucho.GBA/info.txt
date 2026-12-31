@@ -1,3 +1,6 @@
+Motion sensor build by groucho, based on mincer_ray.GBA 2.0.0.
+Do not report bugs of this build to mincer_ray or to the MiSTer repo.
+
 Port by mincer_ray. Original core GBA_MiSTer by various contributors.
 
 Any bugs are likely related to the Pocket port, do not report them to the MiSTer repo.

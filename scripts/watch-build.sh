@@ -27,7 +27,7 @@ mkdir -p build_output
 STAGE=$(mktemp -d build_output/download.XXXXXXXX)
 trap 'rm -rf "$STAGE"' EXIT
 gh run download "$RUN_ID" -n "package-$SAFE_BRANCH" -D "$STAGE"
-unzip -p "$STAGE"/mincer_ray.GBA_*.zip Cores/mincer_ray.GBA/bitstream.rbf_r > "$STAGE/bitstream.rbf_r"
+unzip -p "$STAGE"/groucho.GBA_*.zip Cores/groucho.GBA/bitstream.rbf_r > "$STAGE/bitstream.rbf_r"
 test -s "$STAGE/bitstream.rbf_r"
 mv "$STAGE/bitstream.rbf_r" build_output/bitstream.rbf_r
 gh run download "$RUN_ID" -n reports -D build_output || echo "Reports unavailable."

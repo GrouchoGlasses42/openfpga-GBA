@@ -1,5 +1,7 @@
 # GBA for Analogue Pocket
 
+> **This branch is a separate build of [mincer-ray's GBA core](https://github.com/mincer-ray/openfpga-GBA) 2.0.0.** It adds the [motion sensors](#motion-sensors-everdrive-gba-pro) of an EverDrive GBA PRO and nothing else. It installs as `groucho.GBA`, next to the original core. For everything else, use the original.
+
 [![Latest Release](https://img.shields.io/github/v/tag/mincer-ray/openfpga-GBA?label=latest)](https://github.com/mincer-ray/openfpga-GBA/releases/latest) [![Downloads](https://img.shields.io/github/downloads/mincer-ray/openfpga-GBA/total)](https://github.com/mincer-ray/openfpga-GBA/releases) [![Platform](https://img.shields.io/badge/platform-Analogue%20Pocket-blue)](https://openfpga-library.github.io/analogue-pocket/)
 
 From [MiSTer GBA core](https://github.com/MiSTer-devel/GBA_MiSTer) at the `accuracy` branch
